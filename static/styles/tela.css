@@ -1,0 +1,48 @@
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: #9575CD;
+    height: 700px;
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 20px 30px;
+    max-width: 350px;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-family: "Shadows Into Light", cursive;
+    color: #9575CD;
+}
+
+.Formulario-calculo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    background-color: #673AB7;
+    color: #ffffff;
+}
+
+.shadows-into-light-regular {
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+/* Lilas escuro - #673AB7
+Lilas claro - #9575CD
+Branco - #ffffff */
